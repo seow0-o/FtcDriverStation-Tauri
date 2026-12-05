@@ -1,7 +1,7 @@
 # FTC DS — Tauri
 
-A rebuild of the desktop FTC Driver Station (`../FtcDriverStation`, Electron) on
-[Tauri 2](https://v2.tauri.app): a Rust backend with a React frontend built from the
+A rebuild of [Epiteugma/FtcDriverStation](https://github.com/Epiteugma/FtcDriverStation), the Electron desktop
+FTC Driver Station, on [Tauri 2](https://v2.tauri.app): a Rust backend with a React frontend built from the
 [tauri-ui](https://github.com/agmmnn/tauri-ui) template (shadcn/ui, Tailwind 4), themed strictly black and white.
 It speaks the same Robocol protocol as the phone Driver Station, so nothing needs to be installed on the robot.
 
@@ -58,3 +58,12 @@ bun run build:relay    # rebuild the hub relay after editing relay/ (needs a JDK
 ```
 
 Shortcuts: Cmd+B toggles the sidebar, Cmd+Shift+L switches light/dark.
+
+## Credits
+
+- **[Epiteugma/FtcDriverStation](https://github.com/Epiteugma/FtcDriverStation)**: the original Electron desktop Driver Station.
+  This project is based on it: the Robocol packet code (`src/lib/robocol/`), the protocol state machine and the robot
+  configuration handling are ported from it. The USB connection, the Rust backend and the new UI were added here.
+- **[agmmnn/tauri-ui](https://github.com/agmmnn/tauri-ui)** (MIT): the React + shadcn/ui + Tauri template the frontend
+  started from.
+- **[shadcn/ui](https://ui.shadcn.com)** (MIT): UI components in `src/components/ui/`.
